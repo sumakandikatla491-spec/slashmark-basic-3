@@ -1,0 +1,4 @@
+| Dataset Option                          | Size Estimate | Label Type         | Why It’s Simple to Use                               |
+| --------------------------------------- | ------------- | ------------------ | ---------------------------------------------------- |
+| **UTKFace (aligned, cropped)**          | \~107 MB      | In filename        | Easy-to-process, no face alignment needed            |
+| **Facial Age Estimation (Opendatabay)** | Small ZIP     | CSV-based metadata | Clean structure, ready for regression/classification |
